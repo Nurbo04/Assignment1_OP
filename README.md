@@ -1,6 +1,6 @@
 # Assignment 1
 
-OOP Java assignment (AITU). The program reads points from `src/source.txt`, builds a shape out of them, and prints its perimeter, longest side, and average side.
+OOP Java assignment (AITU). Reads points from `src/source.txt`, builds a shape, and prints the perimeter, longest side, and average side.
 
 ## Files
 - `src/MyApplication.java` - reads the file and runs the program
@@ -9,4 +9,10 @@ OOP Java assignment (AITU). The program reads points from `src/source.txt`, buil
 - `src/source.txt` - input coordinates
 
 ## How to run
-Open the project in IntelliJ IDEA and run `MyApplication.java`.
+Works in any Java IDE (IntelliJ IDEA, Eclipse, NetBeans) or from the terminal with a JDK installed.
+
+Terminal example from the project root:
+```bash
+javac -d out src/models/*.java src/MyApplication.java
+java -cp out MyApplication
+```
